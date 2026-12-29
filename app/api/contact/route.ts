@@ -112,8 +112,8 @@ export async function POST(request: Request) {
 
   const smtpError = error as NodeJS.ErrnoException;
 
-  console.error('Error code:', smtpError.code);
-  console.error('SMTP command:', smtpError.command);
+  // console.error('Error code:', smtpError.code);
+  // console.error('SMTP command:', smtpError.command);
 
   console.error('=================================');
 
